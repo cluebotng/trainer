@@ -1713,14 +1713,14 @@ files = [
 
 [[package]]
 name = "tox"
-version = "4.67.17"
+version = "4.67.18"
 description = "tox is a generic virtualenv management and test command line tool"
 optional = false
 python-versions = ">=3.11"
 groups = ["test"]
 files = [
-    {file = "tox-4.67.17-py3-none-any.whl", hash = "sha256:0bdd50bf5ef104cbaeaafdaa134188b554d6e5a426dd5fc381cb1ca245e823e5"},
-    {file = "tox-4.67.17.tar.gz", hash = "sha256:8b170aa8d97cd3020f221fb876902aa70878b9fcbdbd1440ab3a33502b6c4d4e"},
+    {file = "tox-4.67.18-py3-none-any.whl", hash = "sha256:3ec62fb3cde765edab43bbe66778b343c571cc02e75100927325cf1634aa8c78"},
+    {file = "tox-4.67.18.tar.gz", hash = "sha256:9af60169ad702ea4c92167233da2c5d3f11828801f8e716508bb1fd83fd2e4c6"},
 ]
 
 [package.dependencies]
